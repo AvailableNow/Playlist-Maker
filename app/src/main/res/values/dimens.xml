@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Text sizes (Figma: 26px title, 16px body) -->
+    <dimen name="text_size_title">26sp</dimen>
+    <dimen name="text_size_body">16sp</dimen>
+
+    <!-- Main screen (Figma 360dp width: padding 16, gap 12, radius 10) -->
+    <dimen name="main_screen_padding">16dp</dimen>
+    <dimen name="main_button_margin_vertical">12dp</dimen>
+    <dimen name="main_button_corner_radius">10dp</dimen>
+    <dimen name="main_button_icon_padding">12dp</dimen>
+
+    <!-- Settings screen (Figma: padding 16, toolbar 56, item padding 12, icons 24dp) -->
+    <dimen name="settings_screen_padding_horizontal">16dp</dimen>
+    <dimen name="settings_screen_padding_vertical">16dp</dimen>
+    <dimen name="settings_item_padding_vertical">12dp</dimen>
+    <dimen name="settings_item_spacing">8dp</dimen>
+    <dimen name="settings_toolbar_height">56dp</dimen>
+    <dimen name="settings_divider_height">1dp</dimen>
+    <dimen name="settings_icon_size">24dp</dimen>
+</resources>
+
