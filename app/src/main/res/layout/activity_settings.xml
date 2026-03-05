@@ -20,6 +20,7 @@
             android:layout_height="@dimen/settings_icon_size"
             android:contentDescription="@string/content_back_button"
             android:src="@drawable/settingsback"
+            android:foreground="?attr/selectableItemBackground"
             android:tint="@color/dark_text" />
 
         <TextView
